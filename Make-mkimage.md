@@ -23,16 +23,16 @@ Download bl31 from NXP : [BL31](https://community.nxp.com/docs/DOC-340179)
 (It worked with different branches and OS)
 
 ## SC Firmware
-For this one I can't find source code, but there also a binary <br>
-provided by NXP.
-
 Download firmware-imx from NXP : [firmware-imx](https://www.nxp.com/lgfiles/NMG/MAD/YOCTO/firmware-imx-7.9.bin)
-(It worked with different branches and OS)
+
 ```
+# platform=iMX8dv / iMX8M / iMX8QM / iMX8QX
+platform="iMX8M"
+wget https://www.nxp.com/lgfiles/NMG/MAD/YOCTO/firmware-imx-7.9.bin
 chmod +x firmware-imx-7.9.bin
 ./firmware-imx-7.9.bin
-cp firmware-imx-7.9/firmware/hdmi/cadence/signed_hdmi_imx8m.bin u-boot/
-cp firmware-imx-7.9/firmware-imx-7.9/firmware/ddr/synopsys/lpddr4*.bin u-boot/
+cp firmware-imx-7.9/firmware/hdmi/cadence/signed_hdmi_imx8m.bin         mkimage/$platform/
+cp firmware-imx-7.9/firmware-imx-7.9/firmware/ddr/synopsys/lpddr4*.bin  mkimage/$platform/
 ```
 
 ## Copy Require File
@@ -49,6 +49,7 @@ cp uboot/u-boot-nodtb.bin                  mkimage/$platform/
 ```
 
 #### 2. Copy BL31
-Using the 
+copy from util folder.<br>
 ```bash
+cp util/bl31.bin mkimage/$platform/
 ```
