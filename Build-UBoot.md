@@ -40,7 +40,7 @@ make -j 16
 Now you finished UBoot build up! Eeeeeeeeeeeeeazsy, Right?<br>
 Of course! but here comes the tough stuff.
 
-1. This UBoot can't boot like UBoot of iMX6 did, it need [mkimage]()!
+1. This UBoot can't boot like UBoot of iMX6 did, it need [mkimage](https://github.com/edwinlaiktc/iMX8/wiki/Make-mkimage)!
 2. If your platform is customized, or you used customized DRAM, you will need following information.
 
 ## Tuning DRAM parameter
