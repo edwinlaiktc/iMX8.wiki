@@ -8,5 +8,6 @@ Welcome to the iMX8 wiki!
 
 ### Bonus 
 
+* [Create DDR Training File](https://github.com/edwinlaiktc/iMX8/wiki/Create-DDR-Training-File)
 * [Build ARM Trusted Firmware]()
 * [Setup SD Card Partition]()
